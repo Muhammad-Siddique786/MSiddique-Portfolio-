@@ -94,10 +94,10 @@ function TypingHeading() {
       <span aria-hidden="true" className="invisible block">{FULL}</span>
       <span aria-hidden="true" className="absolute inset-0 block">
         {FULL.slice(0, Math.min(n, SPLIT))}
-        <span className="bg-gradient-to-r from-violet-600 via-fuchsia-500 to-sky-500 bg-clip-text text-transparent dark:from-violet-400 dark:via-fuchsia-400 dark:to-sky-400">
+        <span className=" `bg-gradient-to-r` from-violet-600 via-fuchsia-500 to-sky-500 bg-clip-text text-transparent dark:from-violet-400 dark:via-fuchsia-400 dark:to-sky-400">
           {n > SPLIT ? FULL.slice(SPLIT, n) : ""}
         </span>
-        <span className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] animate-pulse rounded-full bg-violet-500 motion-reduce:hidden dark:bg-violet-400" />
+        <span className="ml-1 inline-block h-[0.85em] `w-[3px]` translate-y-[0.08em] animate-pulse rounded-full bg-violet-500 motion-reduce:hidden dark:bg-violet-400" />
       </span>
     </span>
   );
@@ -110,7 +110,7 @@ export default function Header() {
   return (
     <section
       id="top"
-      className={`relative isolate min-h-[100svh] overflow-hidden bg-[#f6f7fb] text-gray-900 lg:h-[100svh] dark:bg-[#07070d] dark:text-white ${dark ? "dark" : ""}`}
+      className={`relative isolate min-h-100svh overflow-hidden bg-[#f6f7fb] text-gray-900 lg:h-100svh dark:bg-[#07070d] dark:text-white ${dark ? "dark" : ""}`}
     >
       <style>{`
         @keyframes hdr-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -133,14 +133,14 @@ export default function Header() {
             maskImage: "radial-gradient(ellipse 70% 60% at 50% 40%, #000 25%, transparent 75%)",
           }}
         />
-        <div className="absolute left-[50%] top-[-260px] h-[720px] w-[720px] rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.22),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.30),transparent_65%)]" />
-        <div className="absolute bottom-[-280px] left-[-200px] h-[620px] w-[620px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.18),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(2,132,199,0.20),transparent_65%)]" />
-        <div className="absolute right-[-260px] top-[28%] h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(217,70,239,0.14),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(192,38,211,0.18),transparent_65%)]" />
-        <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#f6f7fb] to-transparent dark:from-[#07070d]" />
+        <div className="absolute left-[50%] top-260px h-720px w-720px rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.22),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.30),transparent_65%)]" />
+        <div className="absolute bottom-280px left-200px h-620px w-620px rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.18),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(2,132,199,0.20),transparent_65%)]" />
+        <div className="absolute right-260px top-[28%] h-560px w-560px rounded-full bg-[radial-gradient(circle,rgba(217,70,239,0.14),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(192,38,211,0.18),transparent_65%)]" />
+        <div className="absolute inset-x-0 bottom-0 h-28 `bg-gradient-to-t` from-[#f6f7fb] to-transparent dark:from-[#07070d]" />
       </div>
 
       {/* MAIN */}
-      <div className="mx-auto flex min-h-[100svh] w-full max-w-7xl items-center px-5 pb-8 pt-20 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pt-16">
+      <div className="mx-auto flex min-h-[100svh w-full max-w-7xl items-center px-5 pb-8 pt-20 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pt-16">
         <div className="grid w-full grid-cols-1 items-center gap-4 lg:grid-cols-[1.25fr_0.75fr] lg:gap-10 xl:gap-14">
           {/* RIGHT (phone par pehle dikhta hai) */}
           <div className="hdr-up relative order-first flex flex-col items-center justify-center lg:order-last" style={delay(250)}>
@@ -149,7 +149,7 @@ export default function Header() {
               <div aria-hidden="true" className="absolute -inset-16 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.28),transparent_65%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.35),transparent_65%)]" />
               {/* Rings (photo ke size ke saath scale hoti hain) */}
               <div aria-hidden="true" className="hdr-spin absolute -inset-5 rounded-full border border-dashed border-violet-400/40 sm:-inset-8 lg:-inset-10" />
-              <div aria-hidden="true" className="absolute -inset-2.5 rounded-full border border-gray-300/70 dark:border-white/[0.08] sm:-inset-4 lg:-inset-5" />
+              <div aria-hidden="true" className="absolute -inset-2.5 rounded-full border border-gray-300/70 dark:border-white/0.08 sm:-inset-4 lg:-inset-5" />
 
               <div className="hdr-float relative">
                 <div className="relative box-border h-40 w-40 rounded-full border border-white bg-white p-1.5 shadow-xl shadow-violet-400/40 ring-4 ring-violet-500/20 dark:border-white/10 dark:bg-[#15151d] dark:shadow-violet-950/60 dark:ring-violet-400/25 sm:h-56 sm:w-56 sm:p-2 lg:h-[clamp(180px,36vh,320px)] lg:w-[clamp(180px,36vh,320px)]">
@@ -187,9 +187,9 @@ export default function Header() {
                   href={s.href}
                   aria-label={s.label}
                   {...(s.external ? { target: "_blank", rel: "noreferrer" } : {})}
-                  className={`group flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 ${lift} hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
+                  className={`group flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 ${lift} hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
                 >
-                  <Svg className="h-[18px] w-[18px] transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
+                  <Svg className="h-18px w-18px transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
                     {s.icon}
                   </Svg>
                 </a>
@@ -218,7 +218,7 @@ export default function Header() {
 
             {/* Heading: ek line */}
             <h1
-              className="hdr-up whitespace-nowrap font-display text-[length:clamp(1.2rem,5.4vw,2.1rem)] font-semibold leading-tight tracking-[-0.035em] text-gray-950 sm:text-[length:clamp(1.9rem,4.6vw,2.6rem)] lg:text-[length:clamp(1.6rem,2.9vw,2.35rem)] dark:text-white"
+              className="hdr-up whitespace-nowrap font-display text-length:clamp(1.2rem,5.4vw,2.1rem) font-semibold leading-tight tracking-[-0.035em] text-gray-950 sm:text-length:clamp(1.9rem,4.6vw,2.6rem) lg:text-length:clamp(1.6rem,2.9vw,2.35rem) dark:text-white"
               style={delay(200)}
             >
               <TypingHeading />
@@ -233,7 +233,6 @@ export default function Header() {
               <span aria-hidden="true" className="text-gray-400 dark:text-white/25">•</span>
               <span className="text-violet-700 dark:text-violet-300">Available worldwide</span>
             </div>
-
             <p
               className="hdr-up mx-auto mt-3 max-w-xl text-sm leading-6 text-gray-600 dark:text-white/65 lg:mx-0 lg:leading-7"
               style={delay(380)}
@@ -249,7 +248,7 @@ export default function Header() {
                 className={`group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-violet-500/30 ${lift} hover:-translate-y-0.5 hover:shadow-xl hover:shadow-violet-500/40 active:translate-y-0 dark:bg-violet-500 sm:px-7 ${focus}`}
               >
                 <span aria-hidden="true"
-                  className="absolute inset-y-0 left-0 w-1/2 -translate-x-full skew-x-[-20deg] bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-500 group-hover:translate-x-[250%]" />
+                  className="absolute inset-y-0 left-0 w-1/2 -translate-x-full skew-x-[-20deg] bg-linear-to-r from-transparent via-white/30 to-transparent transition-transform duration-500 group-hover:translate-x-[250%]" />
                 <span className="relative">Let&apos;s work together</span>
                 <Svg className="relative h-4 w-4 transition-transform duration-150 group-hover:translate-x-1">
                   <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />

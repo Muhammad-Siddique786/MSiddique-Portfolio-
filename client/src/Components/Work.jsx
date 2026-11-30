@@ -234,7 +234,7 @@ export default function Work() {
   return (
     <section
       id="work"
-      className={`relative isolate min-h-[100svh] scroll-mt-20 overflow-hidden bg-[#f6f7fb] text-gray-950 transition-colors duration-500 lg:h-[100svh] dark:bg-[#07070d] dark:text-white ${dark ? "dark" : ""
+      className={`relative isolate min-h-100svh scroll-mt-20 overflow-hidden bg-[#f6f7fb] text-gray-950 transition-colors duration-500 lg:h-100svh dark:bg-[#07070d] dark:text-white ${dark ? "dark" : ""
         }`}
     >
       {/* BACKGROUND */}
@@ -251,17 +251,17 @@ export default function Work() {
               "radial-gradient(ellipse 75% 65% at 50% 45%, #000 10%, transparent 80%)",
           }}
         />
-        <div className="work-glow-one absolute -left-64 -top-64 h-[600px] w-[600px] rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.10),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]" />
-        <div className="work-glow-two absolute -bottom-72 -right-64 h-[620px] w-[620px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.08),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(14,165,233,0.13),transparent_68%)]" />
+        <div className="work-glow-one absolute -left-64 -top-64 h-600px w-600px rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.10),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]" />
+        <div className="work-glow-two absolute -bottom-72 -right-64 h-620px w-620px rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.08),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(14,165,233,0.13),transparent_68%)]" />
       </div>
 
       {/* MAIN: laptop par poora 100svh, cards bachi hui jagah lete hain */}
-      <div className="mx-auto flex min-h-[100svh] max-w-7xl flex-col px-5 pb-6 pt-20 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-4 lg:pt-[72px]">
+      <div className="mx-auto flex min-h-100svh max-w-7xl flex-col px-5 pb-6 pt-20 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-4 lg:pt-72px">
         {/* HEADING */}
         <Reveal className="shrink-0 text-center">
           <div className={`mx-auto mb-2 h-px w-12 bg-violet-500/40 dark:bg-violet-400/50 ${HIDE_SHORT}`} />
 
-          <h2 className="font-display text-3xl font-semibold tracking-[-0.05em] sm:text-4xl lg:text-[2.4rem] lg:leading-tight">
+          <h2 className="font-display text-3xl font-semibold tracking-0.05em sm:text-4xl lg:text-[2.4rem] lg:leading-tight">
             Featured Projects
           </h2>
 
@@ -270,7 +270,7 @@ export default function Work() {
             modern technologies.
           </p>
 
-          <div className="mx-auto mt-2 h-1 w-20 overflow-hidden rounded-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-sky-500">
+          <div className="mx-auto mt-2 h-1 w-20 overflow-hidden rounded-full bg-linear-to-r from-violet-500 via-fuchsia-500 to-sky-500">
             <div className="work-heading-line h-full w-full" />
           </div>
         </Reveal>
@@ -344,16 +344,16 @@ export default function Work() {
                   key={`${project.name}-${index}`}
                   {...wrapperProps}
                   aria-hidden={isCopy ? "true" : undefined}
-                  className={`group relative flex h-[430px] w-[82vw] max-w-[390px] shrink-0 flex-col overflow-hidden rounded-[22px] border border-gray-200 bg-white shadow-md shadow-gray-900/5 transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-2 hover:border-violet-300 hover:shadow-xl hover:shadow-violet-500/15 sm:w-[52vw] lg:h-auto lg:w-[calc((100%-40px)/3)] lg:max-w-none dark:border-white/[0.09] dark:bg-[#11111a] dark:shadow-none dark:hover:border-violet-400/30 dark:hover:shadow-violet-500/10 ${project.link ? "cursor-pointer" : "cursor-default"
+                  className={`group relative flex h-430px w-[82vw] max-w-390px shrink-0 flex-col overflow-hidden rounded-[22px] border border-gray-200 bg-white shadow-md shadow-gray-900/5 transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-2 hover:border-violet-300 hover:shadow-xl hover:shadow-violet-500/15 sm:w-[52vw] lg:h-auto lg:w-[calc((100%-40px)/3)] lg:max-w-none dark:border-white/0.09 dark:bg-[#11111a] dark:shadow-none dark:hover:border-violet-400/30 dark:hover:shadow-violet-500/10 ${project.link ? "cursor-pointer" : "cursor-default"
                     } ${focus}`}
                 >
                   {/* Top line */}
-                  <div className="absolute inset-x-0 top-0 z-30 h-[2px] overflow-hidden">
-                    <div className="h-full w-full -translate-x-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-sky-500 transition-transform duration-300 group-hover:translate-x-0" />
+                  <div className="absolute inset-x-0 top-0 z-30 h-2px overflow-hidden">
+                    <div className="h-full w-full -translate-x-full bg-linear-to-r from-violet-500 via-fuchsia-500 to-sky-500 transition-transform duration-300 group-hover:translate-x-0" />
                   </div>
 
                   {/* IMAGE: content ke baad bachi hui saari jagah leti hai */}
-                  <div className="relative min-h-[110px] flex-1 overflow-hidden">
+                  <div className="relative min-h-110px flex-1 overflow-hidden">
                     <img
                       src={project.image}
                       alt={isCopy ? "" : project.name}
@@ -362,7 +362,7 @@ export default function Work() {
                       className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.06]"
                     />
 
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent dark:from-black/80 dark:via-black/15 dark:to-black/5" />
+                    <div className="absolute inset-0 bg-linear-to-t from-black/65 via-black/10 to-transparent dark:from-black/80 dark:via-black/15 dark:to-black/5" />
 
                     {/* Category */}
                     <div className="absolute bottom-3 left-4">
@@ -399,7 +399,7 @@ export default function Work() {
                       {project.technologies.map((technology) => (
                         <span
                           key={technology}
-                          className="rounded-full border border-violet-200 bg-violet-50 px-2.5 py-1 text-[11px] font-semibold text-violet-700 dark:border-violet-400/15 dark:bg-violet-500/[0.08] dark:text-violet-300"
+                          className="rounded-full border border-violet-200 bg-violet-50 px-2.5 py-1 text-[11px] font-semibold text-violet-700 dark:border-violet-400/15 dark:bg-violet-500/0.08 dark:text-violet-300"
                         >
                           {technology}
                         </span>
@@ -407,12 +407,12 @@ export default function Work() {
                     </div>
 
                     {/* Bottom action */}
-                    <div className="mt-4 flex items-center justify-between border-t border-gray-100 pt-3 dark:border-white/[0.08]">
+                    <div className="mt-4 flex items-center justify-between border-t border-gray-100 pt-3 dark:border-white/0.08">
                       <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-gray-500 dark:text-white/40">
                         {project.link ? "Explore Project" : ""}
                       </span>
 
-                      <span className="grid h-8 w-8 place-items-center rounded-full border border-gray-200 bg-gray-50 transition-[transform,background-color] duration-300 group-hover:translate-x-1 group-hover:bg-violet-50 dark:border-white/10 dark:bg-white/[0.04] dark:group-hover:bg-violet-500/10">
+                      <span className="grid h-8 w-8 place-items-center rounded-full border border-gray-200 bg-gray-50 transition-[transform,background-color] duration-300 group-hover:translate-x-1 group-hover:bg-violet-50 dark:border-white/10 dark:bg-white/0.04 dark:group-hover:bg-violet-500/10">
                         <img
                           src={rightArrow}
                           alt=""
@@ -429,7 +429,7 @@ export default function Work() {
 
         {/* CTA (bohat chhoti height par chhup jata hai) */}
         <Reveal delay={140} className={`mt-1 shrink-0 ${HIDE_VERY_SHORT}`}>
-          <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 rounded-xl border border-gray-200 bg-white px-5 py-2.5 dark:border-white/[0.08] dark:bg-white/[0.04]">
+          <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 rounded-xl border border-gray-200 bg-white px-5 py-2.5 dark:border-white/0.08 dark:bg-white/0.04">
             <div className="min-w-0">
               <h3 className="text-xs font-semibold sm:text-sm">Have a project in mind?</h3>
               <p className={`mt-0.5 truncate text-[10px] sm:text-[11px] ${MUTED}`}>
@@ -439,7 +439,7 @@ export default function Work() {
 
             <a
               href="#contact"
-              className={`group inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-2 text-[11px] font-semibold text-white shadow-lg shadow-violet-500/20 transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-violet-500/30 ${focus}`}
+              className={`group inline-flex shrink-0 items-center gap-2 rounded-full bg-linear-to-r from-violet-600 to-fuchsia-600 px-4 py-2 text-[11px] font-semibold text-white shadow-lg shadow-violet-500/20 transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-violet-500/30 ${focus}`}
             >
               Let&apos;s Talk
               <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>

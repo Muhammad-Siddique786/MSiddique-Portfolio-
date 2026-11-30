@@ -133,7 +133,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className={`relative isolate min-h-[100svh] scroll-mt-20 overflow-hidden bg-[#f6f7fb] text-gray-950 transition-colors duration-500 lg:h-[100svh] dark:bg-[#07070d] dark:text-white ${
+      className={`relative isolate min-h-100svh scroll-mt-20 overflow-hidden bg-[#f6f7fb] text-gray-950 transition-colors duration-500 lg:h-100svh dark:bg-[#07070d] dark:text-white ${
         dark ? "dark" : ""
       }`}
     >
@@ -150,15 +150,15 @@ export default function Contact() {
       {/* Glows (blur ke bagair) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-[-220px] h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.18),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
+        className="pointer-events-none absolute left-1/2 top-220px h-520px w-520px -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.18),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-52 -right-40 h-[480px] w-[480px] rounded-full bg-[radial-gradient(circle,rgba(192,132,252,0.20),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(192,38,211,0.12),transparent_68%)]"
+        className="pointer-events-none absolute -bottom-52 -right-40 h-480px w-480px rounded-full bg-[radial-gradient(circle,rgba(192,132,252,0.20),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(192,38,211,0.12),transparent_68%)]"
       />
 
       {/* Main */}
-      <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-center px-5 pb-8 pt-24 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-4 lg:pt-[72px]">
+      <div className="relative z-10 mx-auto flex min-h-100svh max-w-7xl flex-col justify-center px-5 pb-8 pt-24 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-4 lg:pt-72px">
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 14 }}
@@ -188,7 +188,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.05 }}
-            className="flex flex-col rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/[0.08] dark:bg-[#11111a] dark:shadow-none sm:p-6"
+            className="flex flex-col rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/0.08 dark:bg-[#11111a] dark:shadow-none sm:p-6"
           >
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-violet-700 dark:text-violet-300">
               Contact Details
@@ -227,7 +227,7 @@ export default function Contact() {
                 {SKILLS.map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-white/65"
+                    className="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:border-white/10 dark:bg-white/0.04 dark:text-white/65"
                   >
                     {skill}
                   </span>
@@ -248,9 +248,9 @@ export default function Contact() {
                     href={s.href}
                     aria-label={s.label}
                     {...(s.external ? { target: "_blank", rel: "noreferrer" } : {})}
-                    className={`group flex h-8 w-8 mb-2 gap-4 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
+                    className={`group flex h-8 w-8 mb-2 gap-4 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
                   >
-                    <Svg className="h-[20px] w-[20px] transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
+                    <Svg className="h-20px w-20px transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
                       {s.icon}
                     </Svg>
                   </a>
@@ -259,7 +259,7 @@ export default function Contact() {
             </div>
 
             {/* Availability */}
-            <div className="mt-5 flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 dark:border-emerald-400/15 dark:bg-emerald-500/[0.08] lg:mt-auto">
+            <div className="mt-5 flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 dark:border-emerald-400/15 dark:bg-emerald-500/0.08 lg:mt-auto">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60 motion-reduce:animate-none" />
                 <span className="relative h-2 w-2 rounded-full bg-emerald-500" />
@@ -278,7 +278,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.1 }}
-            className="rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/[0.08] dark:bg-[#11111a] dark:shadow-none sm:p-6"
+            className="rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/0.08 dark:bg-[#11111a] dark:shadow-none sm:p-6"
           >
             <div className="mb-4">
               <h3 className="text-lg font-semibold tracking-tight">Send a Message</h3>
@@ -355,7 +355,7 @@ export default function Contact() {
                 {!loading && (
                   <span
                     aria-hidden="true"
-                    className="absolute inset-y-0 left-0 w-1/2 -translate-x-full skew-x-[-20deg] bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-500 group-hover:translate-x-[250%]"
+                    className="absolute inset-y-0 left-0 w-1/2 -translate-x-full skew-x-[-20deg] bg-linear-to-r from-transparent via-white/30 to-transparent transition-transform duration-500 group-hover:translate-x-[250%]"
                   />
                 )}
 
@@ -381,7 +381,7 @@ export default function Contact() {
             <p
               role="status"
               aria-live="polite"
-              className={`mt-3 min-h-[1.25rem] text-center text-xs font-medium ${
+              className={`mt-3 min-h-1.25rem text-center text-xs font-medium ${
                 status.type === "success"
                   ? "text-emerald-600 dark:text-emerald-400"
                   : status.type === "error"

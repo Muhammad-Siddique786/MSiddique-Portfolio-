@@ -1,11 +1,11 @@
-import Contact from './components/Contact'
-import Footer from './components/Footer'
-import Work from './components/Work'
-import Services from './components/Services'
-import About from './components/About'
-import Header from './components/Header'
+import Contact from './Components/Contact'
+import Footer from './Components/Footer'
+import Work from './Components/Work'
+import Services from './Components/Services'
+import About from './Components/About'
+import Header from './Components/Header'
 import Navbar from './Components/Navbar'
-import LenisScroll from './components/LenisScroll'
+import LenisScroll from './Components/LenisScroll'
 
 export default function App() {
     return (

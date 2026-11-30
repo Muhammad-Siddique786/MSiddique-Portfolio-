@@ -122,24 +122,24 @@ export default function Footer() {
 
   return (
     <footer
-      className={`relative isolate overflow-hidden border-t border-gray-200 bg-[#f6f7fb] text-gray-950 transition-colors duration-500 dark:border-white/[0.06] dark:bg-[#07070d] dark:text-white ${
+      className={`relative isolate overflow-hidden border-t border-gray-200 bg-[#f6f7fb] text-gray-950 transition-colors duration-500 dark:border-white/0.06 dark:bg-[#07070d] dark:text-white ${
         dark ? "dark" : ""
       }`}
     >
       {/* Upar patli violet line */}
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-violet-400/50 to-transparent"
+        className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-violet-400/50 to-transparent"
       />
 
       {/* Background glows (blur ke bagair, hilte nahi) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-40 -top-40 -z-10 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.14),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
+        className="pointer-events-none absolute -left-40 -top-40 -z-10 h-420px w-420px rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.14),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-48 -right-40 -z-10 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.12),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(2,132,199,0.14),transparent_68%)]"
+        className="pointer-events-none absolute -bottom-48 -right-40 -z-10 h-460px w-460px rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.12),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(2,132,199,0.14),transparent_68%)]"
       />
 
       {/* Dot Pattern */}
@@ -162,9 +162,9 @@ export default function Footer() {
               Available for opportunities
             </div>
 
-            <h2 className="mx-auto max-w-2xl break-words font-display text-[1.75rem] font-semibold leading-tight tracking-[-0.04em] sm:text-4xl lg:mx-0 lg:text-5xl">
+            <h2 className="mx-auto max-w-2xl wrap-words font-display text-[1.75rem] font-semibold leading-tight tracking-[-0.04em] sm:text-4xl lg:mx-0 lg:text-5xl">
               Let&apos;s build something{" "}
-              <span className="bg-gradient-to-r from-violet-600 via-fuchsia-500 to-sky-500 bg-clip-text text-transparent dark:from-violet-400 dark:via-fuchsia-400 dark:to-sky-400">
+              <span className="bg-linear-to-r from-violet-600 via-fuchsia-500 to-sky-500 bg-clip-text text-transparent dark:from-violet-400 dark:via-fuchsia-400 dark:to-sky-400">
                 great together.
               </span>
             </h2>
@@ -178,7 +178,7 @@ export default function Footer() {
             <div className="mt-6 flex justify-center lg:justify-start">
               <a
                 href={`mailto:${EMAIL}`}
-                className={`group inline-flex max-w-full items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 text-[13px] font-medium text-gray-800 shadow-sm transition-[transform,box-shadow,border-color] duration-150 hover:-translate-y-0.5 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-500/10 dark:border-white/10 dark:bg-white/[0.04] dark:text-white/85 dark:hover:border-violet-400/30 dark:hover:bg-white/[0.07] sm:text-sm ${focus}`}
+                className={`group inline-flex max-w-full items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 text-[13px] font-medium text-gray-800 shadow-sm transition-[transform,box-shadow,border-color] duration-150 hover:-translate-y-0.5 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-500/10 dark:border-white/10 dark:bg-white/0.04 dark:text-white/85 dark:hover:border-violet-400/30 dark:hover:bg-white/[0.07] sm:text-sm ${focus}`}
               >
                 <img
                   src={dark ? mailIconDark : mailIcon}
@@ -213,7 +213,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.name}
-                  className={`group flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
+                  className={`group flex h-11 w-11 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
                 >
                   <span className="transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
                     {social.icon}
@@ -225,7 +225,7 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="my-8 h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent dark:via-white/10 sm:my-10" />
+        <div className="my-8 h-px bg-linear-to-r from-transparent via-gray-200 to-transparent dark:via-white/10 sm:my-10" />
 
         {/* Bottom */}
         <div className="flex flex-col items-center gap-2 text-center sm:flex-row sm:justify-between sm:text-left">

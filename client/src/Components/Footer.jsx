@@ -178,7 +178,7 @@ export default function Footer() {
             <div className="mt-6 flex justify-center lg:justify-start">
               <a
                 href={`mailto:${EMAIL}`}
-                className={`group inline-flex max-w-full items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 text-[13px] font-medium text-gray-800 shadow-sm transition-[transform,box-shadow,border-color] duration-150 hover:-translate-y-0.5 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-500/10 dark:border-white/10 dark:bg-white/0.04 dark:text-white/85 dark:hover:border-violet-400/30 dark:hover:bg-white/[0.07] sm:text-sm ${focus}`}
+                className={`group inline-flex max-w-full items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 text-[13px] font-medium text-gray-800 shadow-sm transition-[transform,box-shadow,border-color] duration-150 hover:-translate-y-0.5 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-500/10 dark:border-white/10 dark:bg-white/[0.04] dark:text-white/85 dark:hover:border-violet-400/30 dark:hover:bg-white/[0.07] sm:text-sm ${focus}`}
               >
                 <img
                   src={dark ? mailIconDark : mailIcon}

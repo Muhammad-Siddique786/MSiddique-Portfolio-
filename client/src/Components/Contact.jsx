@@ -227,7 +227,7 @@ export default function Contact() {
                 {SKILLS.map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:border-white/10 dark:bg-white/0.04 dark:text-white/65"
+                    className="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-white/65"
                   >
                     {skill}
                   </span>
@@ -236,7 +236,28 @@ export default function Contact() {
             </div>
 
             {/* Social icons */}
-            <div className="mt-4">
+            {/* <div className="mt-4">
+              <p className="text-[11px] uppercase tracking-wider text-gray-500 dark:text-white/40">
+                Connect
+              </p>
+
+              <div className="mt-2 flex items-center gap-2.5">
+                {SOCIALS.map((s) => (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    aria-label={s.label}
+                    {...(s.external ? { target: "_blank", rel: "noreferrer" } : {})}
+                    className={`group flex h-8 w-8 mb-2 gap-4 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
+                  >
+                    <Svg className="h-20px w-20px transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
+                      {s.icon}
+                    </Svg>
+                  </a>
+                ))}
+              </div>
+            </div> */}
+             <div className="mt-4">
               <p className="text-[11px] uppercase tracking-wider text-gray-500 dark:text-white/40">
                 Connect
               </p>

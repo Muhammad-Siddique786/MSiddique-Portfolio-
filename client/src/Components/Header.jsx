@@ -2,6 +2,7 @@
 import { useContext, useEffect, useState } from "react";
 import { ThemeContext } from "../context/ThemeContext";
 import myImage from "../assets/my.jpeg";
+import cvFile from "../assets/CV/Muhammad_Siddique_CV (1).pdf";
 
 // Personal details
 const EMAIL = "muhammadsiddique7416@gmail.com";
@@ -10,7 +11,8 @@ const LINKEDIN_URL =
   "https://www.linkedin.com/in/muhammad-siddique-22a60930a/";
 
 // PDF file client/public folder mein rakhein
-const CV_URL = "../assets/CV/Muhammad_Siddique_CV (1).pdf";
+// const CV_URL = "../assets/CV/Muhammad_Siddique_CV (1).pdf";
+const CV_URL = cvFile;
 
 const TECH = [
   { name: "Shopify", dot: "bg-emerald-500" },

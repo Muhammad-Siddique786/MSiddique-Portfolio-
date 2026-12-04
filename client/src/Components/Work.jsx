@@ -35,7 +35,7 @@ const WORKS = [
     description:
       "A responsive weather application that displays location-based weather information through a simple modern interface.",
     technologies: ["React.js", "JavaScript", "API"],
-    link: "",
+    link: "https://weather-j03os2y2x-muhammad-siddique786s-projects.vercel.app/",
   },
   {
     category: "E-Commerce",
@@ -53,7 +53,7 @@ const WORKS = [
     description:
       "A machinery rental platform concept connecting farmers with machinery owners through search, booking and management features.",
     technologies: ["MERN", "MongoDB", "Node.js"],
-    link: "",
+    link: "https://kissan-rent.vercel.app/",
   },
   {
     category: "Web Development",

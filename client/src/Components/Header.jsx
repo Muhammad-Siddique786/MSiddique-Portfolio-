@@ -10,7 +10,7 @@ const LINKEDIN_URL =
   "https://www.linkedin.com/in/muhammad-siddique-22a60930a/";
 
 // PDF file client/public folder mein rakhein
-const CV_URL = "/Muhammad_Siddique_CV.pdf";
+const CV_URL = "../assets/CV/Muhammad_Siddique_CV (1).pdf";
 
 const TECH = [
   { name: "Shopify", dot: "bg-emerald-500" },
@@ -388,7 +388,7 @@ export default function Header() {
 
               <a
                 href={CV_URL}
-                download
+                download="Muhammad_Siddique_CV.pdf"
                 className={`group inline-flex items-center justify-center gap-2 rounded-full border border-violet-300 bg-violet-50 px-5 py-2.5 text-sm font-semibold text-violet-700 shadow-md shadow-violet-500/10 ${lift} hover:-translate-y-0.5 hover:shadow-lg hover:shadow-violet-500/20 active:translate-y-0 dark:border-violet-400/40 dark:bg-violet-500/15 dark:text-white sm:px-7 ${focus}`}
               >
                 Download CV

@@ -1,3 +1,4 @@
+
 import { useContext, useState } from "react";
 import { motion } from "framer-motion";
 
@@ -23,7 +24,8 @@ const inputClass =
   "placeholder:text-gray-400 focus:border-violet-500 focus:ring-4 focus:ring-violet-500/10 disabled:opacity-60 " +
   "dark:border-white/10 dark:bg-white/[0.04] dark:text-white dark:placeholder:text-white/35";
 
-const labelClass = "mb-1.5 block text-xs font-medium text-gray-700 dark:text-white/70";
+const labelClass =
+  "mb-1.5 block text-xs font-medium text-gray-700 dark:text-white/70";
 
 const Svg = ({ children, className = "h-4 w-4" }) => (
   <svg
@@ -58,8 +60,15 @@ const SOCIALS = [
     external: true,
     icon: (
       <>
-        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-        <path d="M9 18c-4.51 2-5-2-7-2" />
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle
+          cx="17.5"
+          cy="6.5"
+          r="1"
+          fill="currentColor"
+          stroke="none"
+        />
       </>
     ),
   },
@@ -120,20 +129,29 @@ export default function Contact() {
       const json = await res.json().catch(() => ({}));
 
       if (res.ok) {
-        setStatus({ type: "success", text: "Message sent successfully. I'll get back to you soon." });
+        setStatus({
+          type: "success",
+          text: "Message sent successfully. I'll get back to you soon.",
+        });
         form.reset();
       } else {
-        setStatus({ type: "error", text: json.error || "Something went wrong. Try again." });
+        setStatus({
+          type: "error",
+          text: json.error || "Something went wrong. Try again.",
+        });
       }
     } catch {
-      setStatus({ type: "error", text: "Network error. Please try again later." });
+      setStatus({
+        type: "error",
+        text: "Network error. Please try again later.",
+      });
     }
   };
 
   return (
     <section
       id="contact"
-      className={`relative isolate min-h-100svh scroll-mt-20 overflow-hidden bg-[#f6f7fb] text-gray-950 transition-colors duration-500 lg:h-100svh dark:bg-[#07070d] dark:text-white ${
+      className={`relative isolate min-h-[100svh] scroll-mt-20 overflow-hidden bg-[#f6f7fb] text-gray-950 transition-colors duration-500 lg:h-[100svh] dark:bg-[#07070d] dark:text-white ${
         dark ? "dark" : ""
       }`}
     >
@@ -145,20 +163,24 @@ export default function Contact() {
       />
 
       {/* Dot Pattern */}
-      <div aria-hidden="true" className="contact-dots pointer-events-none absolute inset-0" />
+      <div
+        aria-hidden="true"
+        className="contact-dots pointer-events-none absolute inset-0"
+      />
 
       {/* Glows (blur ke bagair) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-220px h-520px w-520px -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.18),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
+        className="pointer-events-none absolute left-1/2 top-[220px] h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.18),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
       />
+
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-52 -right-40 h-480px w-480px rounded-full bg-[radial-gradient(circle,rgba(192,132,252,0.20),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(192,38,211,0.12),transparent_68%)]"
+        className="pointer-events-none absolute -bottom-52 -right-40 h-[480px] w-[480px] rounded-full bg-[radial-gradient(circle,rgba(192,132,252,0.20),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(192,38,211,0.12),transparent_68%)]"
       />
 
       {/* Main */}
-      <div className="relative z-10 mx-auto flex min-h-100svh max-w-7xl flex-col justify-center px-5 pb-8 pt-24 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-4 lg:pt-72px">
+      <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-center px-5 pb-8 pt-24 sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-4 lg:pt-[72px]">
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 14 }}
@@ -176,7 +198,8 @@ export default function Contact() {
           </h2>
 
           <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-gray-600 dark:text-white/60 [@media(max-height:760px)]:hidden">
-            Have a project in mind? Let’s build something modern, useful and impactful together.
+            Have a project in mind? Let’s build something modern, useful and
+            impactful together.
           </p>
         </motion.div>
 
@@ -188,7 +211,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.05 }}
-            className="flex flex-col rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/0.08 dark:bg-[#11111a] dark:shadow-none sm:p-6"
+            className="flex flex-col rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/[0.08] dark:bg-[#11111a] dark:shadow-none sm:p-6"
           >
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-violet-700 dark:text-violet-300">
               Contact Details
@@ -199,8 +222,8 @@ export default function Contact() {
             </h3>
 
             <p className="mt-2 text-[13px] leading-6 text-gray-600 dark:text-white/55">
-              Whether you need a Shopify store, MERN application or modern React website, I’d love
-              to hear about it.
+              Whether you need a Shopify store, MERN application or modern
+              React website, I’d love to hear about it.
             </p>
 
             {/* Email */}
@@ -236,7 +259,7 @@ export default function Contact() {
             </div>
 
             {/* Social icons */}
-            {/* <div className="mt-4">
+            <div className="mt-4">
               <p className="text-[11px] uppercase tracking-wider text-gray-500 dark:text-white/40">
                 Connect
               </p>
@@ -247,31 +270,12 @@ export default function Contact() {
                     key={s.label}
                     href={s.href}
                     aria-label={s.label}
-                    {...(s.external ? { target: "_blank", rel: "noreferrer" } : {})}
-                    className={`group flex h-8 w-8 mb-2 gap-4 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
+                    {...(s.external
+                      ? { target: "_blank", rel: "noreferrer" }
+                      : {})}
+                    className={`group flex h-8 w-8 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
                   >
-                    <Svg className="h-20px w-20px transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
-                      {s.icon}
-                    </Svg>
-                  </a>
-                ))}
-              </div>
-            </div> */}
-             <div className="mt-4">
-              <p className="text-[11px] uppercase tracking-wider text-gray-500 dark:text-white/40">
-                Connect
-              </p>
-
-              <div className="mt-2 flex items-center gap-2.5">
-                {SOCIALS.map((s) => (
-                  <a
-                    key={s.label}
-                    href={s.href}
-                    aria-label={s.label}
-                    {...(s.external ? { target: "_blank", rel: "noreferrer" } : {})}
-                    className={`group flex h-8 w-8 mb-2 gap-4 items-center justify-center rounded-xl bg-linear-to-br from-violet-500 to-fuchsia-500 text-white shadow-md shadow-violet-500/30 transition-[transform,box-shadow] duration-150 hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-500/40 active:translate-y-0 ${focus}`}
-                  >
-                    <Svg className="h-20px w-20px transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
+                    <Svg className="h-5 w-5 transition-transform duration-150 group-hover:rotate-6 group-hover:scale-110">
                       {s.icon}
                     </Svg>
                   </a>
@@ -280,7 +284,7 @@ export default function Contact() {
             </div>
 
             {/* Availability */}
-            <div className="mt-5 flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 dark:border-emerald-400/15 dark:bg-emerald-500/0.08 lg:mt-auto">
+            <div className="mt-5 flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 dark:border-emerald-400/15 dark:bg-emerald-500/[0.08] lg:mt-auto">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60 motion-reduce:animate-none" />
                 <span className="relative h-2 w-2 rounded-full bg-emerald-500" />
@@ -299,10 +303,12 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.1 }}
-            className="rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/0.08 dark:bg-[#11111a] dark:shadow-none sm:p-6"
+            className="rounded-[22px] border border-gray-200 bg-white p-5 shadow-sm dark:border-white/[0.08] dark:bg-[#11111a] dark:shadow-none sm:p-6"
           >
             <div className="mb-4">
-              <h3 className="text-lg font-semibold tracking-tight">Send a Message</h3>
+              <h3 className="text-lg font-semibold tracking-tight">
+                Send a Message
+              </h3>
 
               <p className="mt-1 text-xs text-gray-600 dark:text-white/50">
                 Fill in the details below and I’ll get back to you.
@@ -315,6 +321,7 @@ export default function Contact() {
                 <label htmlFor="contact-name" className={labelClass}>
                   Your Name
                 </label>
+
                 <input
                   id="contact-name"
                   type="text"
@@ -332,6 +339,7 @@ export default function Contact() {
                 <label htmlFor="contact-email" className={labelClass}>
                   Email Address
                 </label>
+
                 <input
                   id="contact-email"
                   type="email"
@@ -350,6 +358,7 @@ export default function Contact() {
               <label htmlFor="contact-message" className={labelClass}>
                 Your Message
               </label>
+
               <textarea
                 id="contact-message"
                 name="message"
@@ -402,12 +411,12 @@ export default function Contact() {
             <p
               role="status"
               aria-live="polite"
-              className={`mt-3 min-h-1.25rem text-center text-xs font-medium ${
+              className={`mt-3 min-h-[1.25rem] text-center text-xs font-medium ${
                 status.type === "success"
                   ? "text-emerald-600 dark:text-emerald-400"
                   : status.type === "error"
-                  ? "text-red-600 dark:text-red-400"
-                  : "text-gray-600 dark:text-white/60"
+                    ? "text-red-600 dark:text-red-400"
+                    : "text-gray-600 dark:text-white/60"
               }`}
             >
               {status.text}
@@ -432,6 +441,7 @@ export default function Contact() {
           background-image: radial-gradient(rgba(109, 40, 217, 0.09) 1px, transparent 1px);
           background-size: 26px 26px;
         }
+
         .dark .contact-dots {
           background-image: radial-gradient(rgba(167, 139, 250, 0.07) 1px, transparent 1px);
         }

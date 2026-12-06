@@ -5,7 +5,8 @@ import mailIcon from "../assets/mail_icon.png";
 import mailIconDark from "../assets/mail_icon_dark.png";
 
 // Apni details yahan badlein
-const EMAIL = "muhammadsiddique7416@gmail.com";
+const EMAIL = "muhammadsiddique6042@gmail.com";
+const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}`;
 const GITHUB_URL = "https://github.com/Muhammad-Siddique786";
 const LINKEDIN_URL = "https://www.linkedin.com/in/muhammad-siddique-22a60930a/";
 const INSTAGRAM_URL = "https://www.instagram.com/muhammadsiddique7416/";
@@ -120,9 +121,18 @@ export default function Footer() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const handleEmailClick = (e) => {
+    // Phone par mailto (mail app) chalne dein
+    if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) return;
+
+    // Desktop par seedha Gmail compose naye tab mein
+    e.preventDefault();
+    window.open(GMAIL_COMPOSE, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <footer
-      className={`relative isolate overflow-hidden border-t border-gray-200 bg-[#f6f7fb] text-gray-950 transition-colors duration-500 dark:border-white/0.06 dark:bg-[#07070d] dark:text-white ${
+      className={`relative isolate overflow-hidden border-t border-gray-200 bg-[#f6f7fb] text-gray-950 transition-colors duration-500 dark:border-white/[0.06] dark:bg-[#07070d] dark:text-white ${
         dark ? "dark" : ""
       }`}
     >
@@ -135,11 +145,11 @@ export default function Footer() {
       {/* Background glows (blur ke bagair, hilte nahi) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-40 -top-40 -z-10 h-420px w-420px rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.14),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
+        className="pointer-events-none absolute -left-40 -top-40 -z-10 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.14),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_68%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-48 -right-40 -z-10 h-460px w-460px rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.12),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(2,132,199,0.14),transparent_68%)]"
+        className="pointer-events-none absolute -bottom-48 -right-40 -z-10 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.12),transparent_68%)] dark:bg-[radial-gradient(circle,rgba(2,132,199,0.14),transparent_68%)]"
       />
 
       {/* Dot Pattern */}
@@ -178,6 +188,7 @@ export default function Footer() {
             <div className="mt-6 flex justify-center lg:justify-start">
               <a
                 href={`mailto:${EMAIL}`}
+                onClick={handleEmailClick}
                 className={`group inline-flex max-w-full items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 text-[13px] font-medium text-gray-800 shadow-sm transition-[transform,box-shadow,border-color] duration-150 hover:-translate-y-0.5 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-500/10 dark:border-white/10 dark:bg-white/[0.04] dark:text-white/85 dark:hover:border-violet-400/30 dark:hover:bg-white/[0.07] sm:text-sm ${focus}`}
               >
                 <img

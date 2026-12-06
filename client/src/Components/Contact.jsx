@@ -9,7 +9,7 @@ import rightArrowWhite from "../assets/right-arrow-white.png";
 const API = import.meta.env.VITE_API_URL || "";
 
 // Apni details yahan badlein
-const EMAIL = "muhammadsiddique7416@gmail.com";
+const EMAIL = "muhammadsiddique6042@gmail.com";
 const GITHUB_URL = "https://github.com/Muhammad-Siddique786";
 const LINKEDIN_URL = "https://www.linkedin.com/in/muhammad-siddique-22a60930a/";
 const INSTAGRAM_URL = "https://www.instagram.com/muhammadsiddique7416/";

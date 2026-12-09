@@ -17,7 +17,7 @@ const WORKS = [
     description:
       "A practical parcel management system for tracking pending, dispatched and returned shipments through a clean workflow.",
     technologies: ["React.js", "Firebase", "Tailwind CSS"],
-    link: "",
+    link: "https://parcel-flow-manager.vercel.app/",
   },
   {
     category: "Task Management",
